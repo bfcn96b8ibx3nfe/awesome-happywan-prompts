@@ -34,7 +34,7 @@ HappyWan is HappyWan video model for expressive short clips.
 
 - **140** prompts in this collection
 - **7** Category
-- Last updated: 2026-12-20
+- Last updated: 2026-12-21
 - apimart.ai/model/happywan
 
 ## Browse by Category
